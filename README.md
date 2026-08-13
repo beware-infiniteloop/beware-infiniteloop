@@ -1,6 +1,6 @@
 ## Experience:
 - Summer Research Intern at Indian Institute of Technology(IIT) Kharagpur under Dr. Mainak Mondal. May 2026 - Present.
-- Research Intern at Jadavpur University under Prof. Ram Sarkar. July - September 2026.
+- Research Intern at Jadavpur University under Prof. Ram Sarkar. June - September 2025.
 
 
 ## Papers & Preprints:
