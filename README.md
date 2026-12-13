@@ -72,9 +72,9 @@ class Ayushi:
 | 👁️ [**computer-vision-labs**](https://github.com/beware-infiniteloop/computer-vision-labs) | 12 hands-on CV labs — edges, features, segmentation, matching. | OpenCV, NumPy |
 | 🛰️ [**trackerland-flows**](https://github.com/beware-infiniteloop/trackerland-flows) | CI flows over location-tracking app reviews with a live dashboard. | Python |
 
-### 🔁 Also — a tiny monument to overfitting
+### 🦥 Also — a small silly website
 
-> **[is-the-model-done-training-yet.](https://beware-infiniteloop.github.io/is-the-model-done-yet/)** &nbsp; a cursed little training dashboard that answers the question every ML engineer asks at 3 a.m. &nbsp;·&nbsp; the answer is no &nbsp;·&nbsp; [source](https://github.com/beware-infiniteloop/is-the-model-done-yet)
+> **[today-you-are.](https://beware-infiniteloop.github.io/today-you-are/)** &nbsp; tap for another weird animal — that is who you are today. &nbsp;·&nbsp; [source](https://github.com/beware-infiniteloop/today-you-are)
 
 ---
 
