@@ -67,7 +67,8 @@ class Ayushi:
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| 🧠 [**aethergrid**](https://github.com/beware-infiniteloop/aethergrid) | Distributed AI workload orchestration — schedules jobs across workers with leases, isolation and failure recovery. | Python, Distributed Systems |
+| 💬 [**figment**](https://github.com/beware-infiniteloop/figment) | Low-cost character-chat platform — vLLM + Qwen 2.5, KV-prefix-cached prompts, rolling-summary memory, scale-to-zero. **~$0.02 GPU per 1k replies** at 48 concurrent users on H100. | Next.js, Python, vLLM, Postgres |
+| 🧠 [**aethergrid**](https://github.com/beware-infiniteloop/aethergrid) | Distributed AI workload orchestration — schedules jobs across workers with time-bound leases, tenant isolation, and failure recovery. | Python, Distributed Systems |
 | 📦 [**freight-rate-prediction**](https://github.com/beware-infiniteloop/freight-rate-prediction) | End-to-end ML pipeline predicting freight rates from logistics data. | Pandas, scikit-learn, Jupyter |
 | 👁️ [**computer-vision-labs**](https://github.com/beware-infiniteloop/computer-vision-labs) | 12 hands-on CV labs — edges, features, segmentation, matching. | OpenCV, NumPy |
 | 🛰️ [**trackerland-flows**](https://github.com/beware-infiniteloop/trackerland-flows) | CI flows over location-tracking app reviews with a live dashboard. | Python |
